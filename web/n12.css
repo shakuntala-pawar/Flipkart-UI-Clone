@@ -1,0 +1,180 @@
+#tr{
+
+    height: 200px;
+    width: 200px;
+    background-color: darkcyan;
+    transition-property: all;
+    transition-duration: 3s;
+    transition-timing-function: steps(4);
+    color: white;
+    transition-delay: 1s;
+    transform: rotate(45deg);
+    position: relative;
+    /*rotate: x 45deg;*/
+    left: 30px
+
+}
+
+@media (min-width:550px) {
+    #tr{
+        background-color: brown;
+    }
+    
+}
+
+#tr:hover{
+
+    background-image: url("sunf.avif");
+    background-size: cover;
+}
+
+#tr:active{
+    border-radius: 50%;
+}
+
+#ct{
+
+    height: 200px;
+    width: 200px;
+    background-color: darkcyan;
+    
+    display: inline-block;
+    border: 2px solid black;
+    
+    transition: all 2s ease-in-out 1s;
+}
+#ct:hover{
+    transform: scale(0.5);
+}
+
+
+#ct2{
+
+    height: 200px;
+    width: 200px;
+    background-color: darkcyan;
+    
+    display: inline-block;
+    border: 2px solid black;
+    
+    transition: all 2s ease-in-out 1s;
+}
+
+#ct2:hover{
+    transform: scaleY(2);
+}
+
+
+#ct3{
+
+    height: 200px;
+    width: 200px;
+    background-color: darkcyan;
+    
+    display: inline-block;
+    
+    border: 2px solid black;
+    transition: all 2s ease-in-out 1s;
+}
+
+#ct3:hover{
+    transform: scalex(2);
+}
+
+#ct4{
+
+    height: 200px;
+    width: 200px;
+    background-color: darkcyan;
+    
+    display: inline-block;
+    
+    border: 2px solid black;
+    transition: all 2s ease-in-out 1s;
+}
+
+#ct4:hover{
+    transform: rotate(90deg);
+}
+
+#one{
+
+    height: 200px;
+    width: 200px;
+    background-color: indigo;
+    
+    display: inline-block;
+    
+    border: 2px solid black;
+    transition: all 2s ease-in-out 1s;
+}
+
+#one:hover{
+    transform: translate(300px);
+}
+
+#two{
+
+    height: 200px;
+    width: 200px;
+    background-color: indigo;
+    position: relative;
+    left: 300px;
+    
+    display: inline-block;
+    border: 2px solid black;
+    transition: all 2s ease-in-out 1s;
+}
+
+#two:hover{
+    transform: translateY(-300px);
+}
+#three{
+
+    height: 200px;
+    width: 200px;
+    background-color: indigo;
+    position: relative;
+    left: 500px;
+    
+    display: inline-block;
+    border: 2px solid black;
+    transition: all 2s ease-in-out 1s;
+}
+
+#three:hover{
+    transform: translate( 100px, 80px);
+}
+
+
+#lily{
+
+    height: 200px;
+    width: 200px;
+    background-color: indianred;
+   
+    
+    display: inline-block;
+    border: 2px solid black;
+    transition: all 2s ease-in-out 1s;
+}
+
+#lily:hover{
+    transform: skew(30deg);
+}
+
+#lily1{
+
+    height: 200px;
+    width: 200px;
+    background-color: indianred;
+   position: relative;
+    left: 500px;
+    display: inline-block;
+    border: 2px solid black;
+    transition: all 2s ease-in-out 1s;
+}
+
+#lily1:hover{
+    transform: skew(90deg);
+}

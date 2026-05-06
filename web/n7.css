@@ -1,0 +1,93 @@
+.jio{
+    background-color:steelblue;
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+    margin: 25px 25px 25px 25px;
+    padding: 25px 25px 25px 25px;
+
+}
+#b1{
+   visibility: hidden; 
+
+   
+}
+#b2{
+    visibility: hidden;    
+    display: none;
+ }
+#a1{
+
+    background-color: rgba(200,0,0,0);
+}
+
+#a2{
+
+    background-color: rgba(200,0,0,0.5);
+}
+#a3{
+
+   background-color:  rgba(200,0,0,1);
+}
+#c1{
+
+    background-color: rgba(50,200,50,0.35);
+}
+
+#c2{
+
+    background-color: rgba(20,200,50,0.5);
+}
+#c3{
+
+   background-color:  rgba(50,200,50,1);
+}
+
+#pa{
+    height: 100px;
+    width: 100px;
+    background-color: cadetblue;
+    font-size: 10px;
+}
+
+#ch{
+
+    width: 5em; /* for width  with em, depends on parent font size , 5x10px=50 width */
+    height: 50px;
+    
+    margin: 25px 25px 25px 25px;
+    background-color: indigo;
+    font-size: 2em; /* 2 times of parent's font size*/
+    
+
+}
+#er{
+    
+    width: 100px; /* for width  with rem, depends on parefont size , 5x10px=50 width */
+    height: 100px;
+    
+    margin: 25px 25px 25px 25px;
+    background-color: yellowgreen;
+   
+    
+
+}#er1{
+    
+    width: 5rem; /* for width  with rem, depends on body or html tag , 5x10px=50 width */
+    height: 50px;
+    
+    margin: 25px 25px 25px 25px;
+    background-color: indigo;
+   
+    
+
+}
+
+
+
+
+
+
+
+
+

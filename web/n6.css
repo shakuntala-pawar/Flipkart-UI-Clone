@@ -1,0 +1,79 @@
+div{
+    background-color: lavender;
+    height: 50px;
+    width: 100px;
+    
+   border: 2px SOLID black;
+   display: block;
+
+
+
+   
+}
+.helo{
+    background-color: palevioletred;
+    height: 50px;
+    width: 100px;
+    
+   border: 2px SOLID black;
+   display: inline block;
+   margin: 25px 25px 25px 25px;
+   padding: 25px 25px 25px 25px;
+
+
+
+
+
+
+}
+#one{
+    background-color: black;
+    height: 700px;
+    width: 200px;
+    border: 1px solid wheat;
+    margin: 200px 200px 200px 200px;
+}
+
+.t1{
+     border-radius: 50px;
+     background-color: red;
+     height: 100px;
+     width: 100px;
+    margin: 50px 50px 20px 50px;
+
+
+}
+.t2{
+    border-radius: 50px;
+    background-color: yellow;
+    height: 100px;
+    width: 100px;
+    margin: 50px 50px 20px 50px;
+
+             
+
+
+}
+.t3{
+    border-radius: 50px;
+    background-color: green;
+    height: 100px;
+    width: 100px;
+    margin: 50px 50px 20px 50px;
+
+
+
+}
+button{
+    
+    background-color: white;
+    color: aqua;
+    display: block;
+    margin: 50px 50px 50px 50px;
+    font-size: larger;
+}
+
+
+
+
+

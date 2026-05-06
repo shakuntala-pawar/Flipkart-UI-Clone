@@ -1,0 +1,29 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+#nav{ background-color: black;
+     color: white;
+     height: 60px;
+
+
+
+
+}
+button{
+    background-color: #f08804;
+    color:black;
+}
+
+
+a{
+    color: white;
+    margin-right: 200px;
+    text-decoration: none;
+    }
+
+#logo{
+
+    color: #f08804;
+}

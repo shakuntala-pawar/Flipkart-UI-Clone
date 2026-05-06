@@ -1,0 +1,121 @@
+body{
+    text-align: center;
+}
+
+#container{
+
+    height: 500px;
+    width: 1400px;
+   border: 2px solid black;
+   display: flex;
+   flex-direction: column;
+   justify-content: space-around;
+   
+   
+
+
+}
+div{
+
+    height: 100px;
+    width: 200px;
+    display: inline-block;
+
+
+    border: 2px solid black;
+}
+
+#m1{
+    
+    background-color: #ffa408;
+    border: 2px solid black;
+}
+#m2{
+    
+    background-color: rgba(45, 0, 128, 0.479);
+    border: 2px solid black;
+    align-self: center;
+    
+}
+
+#m3{
+    
+    background-color: palevioletred;
+    border: 2px solid black;
+}
+
+
+
+#m4{
+    
+    background-color: rgba(165, 42, 42, 0.568);
+    border: 2px solid black;
+    align-self: last baseline;
+}
+#m5{
+    
+    background-color: rgba(0, 85, 128, 0.75);
+    border: 2px solid black;
+}
+
+
+
+#jelly{
+
+    height: 700px;
+    width: 1200px;
+    border: 2px solid black;
+    display: flex;
+    text-align: center;
+    flex-direction: row;
+    justify-content: center;
+    flex-grow: 1;
+   
+   
+   
+
+
+}#j1{
+    
+    background-color: #ffa408;
+    border: 2px solid black;
+   
+}
+#j2{
+    
+    background-color: rgba(45, 0, 128, 0.479);
+    border: 2px solid black;
+    flex-shrink: 2;
+    
+   
+   
+}
+
+#j3{
+    
+    background-color: palevioletred;
+    border: 2px solid black;
+    
+    
+}
+
+
+
+#j4{
+    
+    background-color: rgba(165, 42, 42, 0.568);
+    border: 2px solid black;
+    flex-grow: 2;
+}
+#j5{
+    
+    background-color: rgba(0, 85, 128, 0.75);
+    border: 2px solid black;
+    
+}
+
+
+
+
+
+

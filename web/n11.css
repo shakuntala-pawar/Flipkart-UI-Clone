@@ -1,0 +1,253 @@
+#mia{
+    height: 50px;
+    width: 50px;
+    background-color: palevioletred;
+}
+
+
+@media (width : 600px) {
+#mia{
+        background-color:red;
+}
+}
+
+@media (min-width : 600px) {
+    #mia{
+            background-color:green;
+    }
+    }
+
+@media (min-width: 200px) and (max-width:300px){
+
+        #mia{
+                background-color: darkcyan;
+        }
+        
+}
+#kop{
+
+        height: 200px;
+        width: 200px;
+        background-color: darkcyan;
+        display: inline-block;
+    }
+    
+    @media (min-width: 600px){
+    
+        #kop{
+            
+           
+            background-color: palevioletred;
+            border-radius: 50%;
+    
+    
+    
+    
+    
+    
+    
+        }
+}
+
+
+#dop{
+
+        height: 200px;
+        width: 200px;
+        background-color: darkcyan;
+}
+    
+@media (max-width: 300px){
+    
+           #dop{
+               background-color: green;
+           }
+    
+}
+@media (min-width: 300px) and (max-width: 400px){
+    
+        #dop{
+            background-color: pink;
+    }
+}
+    
+@media (min-width: 400px) and (max-width: 600px){
+    
+        #dop{
+            background-color: red;
+        }
+    
+}
+    
+@media (min-width: 600px){
+    
+        #dop{
+            
+            background-image: url("trees.avif");
+            background-size: cover;
+    
+        }
+    
+}
+
+#barbie{
+
+        height: 400px;
+        width: 1200px;
+        border: 2px solid black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        
+        
+}
+
+
+#tori{
+        height: 200px;
+        width: 200px;
+        background-color: darkslateblue;
+        border: 2px solid pink;
+        transition-property:all ;
+        transition-duration: 2s;
+        color: white;
+        
+
+}
+
+#tori:hover{
+        background-color: orange;
+        border-radius: 50%;
+}
+
+#tori:active{
+        background-color: pink;
+        border-radius: 0%;
+        
+}
+
+
+
+
+    
+    
+#kera{
+        height: 200px;
+        width: 200px;
+        background-color: rgba(130, 0, 52, 0.777);
+        border: 2px solid pink;
+        color: white;
+        transition-property: all;
+        transition-duration: 2s;
+        transition-timing-function: steps(5);
+        justify-content: center;
+       
+}
+#kera:hover{
+        background-color: blue;
+        
+}
+#merliah{
+        height: 200px;
+        width: 200px;
+        background-color: rgba(0, 35, 130, 0.63);
+        border: 2px solid pink;
+        color: white;
+        transition-property: all;
+        transition-duration: 2s;
+        transition-timing-function: steps(5);
+}
+#merliah:hover{
+        background-image: url("flower.avif");
+        background-size: cover;
+        
+}
+#sofia{
+        height: 200px;
+        width: 200px;
+        background-color: indianred;
+        border: 2px solid pink;
+        transition-property:all ;
+        transition-duration: 2s;
+        color: white;
+       
+
+}
+
+#sofia:hover{
+        background-image: url("rm2.avif");
+        background-size: cover;
+        border-radius: 50%;
+}
+
+#sofia:active{
+        background-color: pink;
+        border-radius: 0%;
+        
+}
+#alina{
+        height: 200px;
+        width: 200px;
+        background-color: grey;
+        border: 2px solid pink;
+        transition-property:all ;
+        transition-duration: 2s;
+        color: white;
+        transition-timing-function: ease-in;
+
+}
+
+#alina::shadow{
+       background-color: aqua;
+}
+
+#alina:active{
+        background-color: rgba(0, 0, 0, 0.339);
+        border-radius: 45%;
+        
+}
+
+#mariposa{
+        height: 200px;
+        width: 200px;
+        background-color: palevioletred;
+        border: 2px solid pink;
+        transition-property:all ;
+        transition-duration: 2s;
+        color: white;
+        
+       
+}
+
+#mariposa::shadow{
+       background-color: aqua;
+}
+
+#mariposa:active{
+        background-color: pink;
+       
+        
+}
+
+.goa{
+        height: 100px;
+        width: 100px;
+        background-color: greenyellow;
+    /*    transition-property: all;
+        transition-duration: 2s;
+        transition-timing-function: ease-in;
+        transition-delay: 1s; */
+
+        transition: all 2s ease-in 1s;
+
+}
+
+.goa:hover{
+        background-color: coral;
+        color: white;
+        font-size: 20px;
+}
+
+.goa:active{
+        background-color: purple;
+}

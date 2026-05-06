@@ -1,0 +1,98 @@
+#ani1{
+   background-color: rgb(238, 130, 130);
+   color: black;
+   height: 150px;
+   width: 150px;
+   border: 2px solid black;
+   position: relative;
+  
+  animation-name: colorAnimate;
+  animation-duration: 2s;
+ animation-timing-function:ease-in ;
+  animation-delay: 0s;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+}
+
+@keyframes colorAnimate{
+ from{ left: 0px;
+     border-radius: 50%;
+    background-image: url("rm2.avif");
+    background-size: cover;
+   }
+ to{ left:400px;
+      background-image: url("trees.avif");
+      
+    color: white;
+   }
+
+}
+
+#ani2{
+   background-color: rgb(238, 130, 130);
+   color: black;
+   height: 150px;
+   width: 150px;
+   border: 2px solid black;
+   position:relative;
+  display: block;
+   
+  /*animation-name: Oggy;
+  animation-duration: 2s;
+  animation-timing-function:ease-in ;
+  animation-delay: 0s;
+  animation-iteration-count: infinite;
+  animation-direction: reverse;*/
+  animation:  Oggy 2s linear 1s infinite reverse;
+}
+
+@keyframes Oggy{
+ from{ left: 0px;
+
+      background-color: maroon;
+
+   }
+
+ to{ left:400px;
+
+     background-color: darkcyan;
+
+   }
+
+}
+
+
+#ani3{
+   background-color: rgb(238, 130, 130);
+   color: black;
+   height: 150px;
+   width: 150px;
+   border: 2px solid black;
+   position:fixed;
+ 
+  /*animation-name: Oggy;
+  animation-duration: 2s;
+  animation-timing-function:ease-in ;
+  animation-delay: 0s;
+  animation-iteration-count: infinite;
+  animation-direction: reverse;*/
+  animation:  kio 2s linear 1s infinite normal;
+}
+
+@keyframes kio{
+ 0%{ left: 0px;
+     background-color: indigo;
+     
+
+   }
+   50%{
+         background-color: palevioletred;
+
+   }
+
+ 100%{ left:400px;
+     background-color: darkcyan;
+
+   }
+
+}

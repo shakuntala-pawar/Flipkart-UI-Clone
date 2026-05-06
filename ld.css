@@ -1,0 +1,62 @@
+
+
+#a2{
+    color: rgba(0, 183, 255, 0.438);
+    text-align: center;
+    display: inline;
+    text-decoration: none;
+}
+input{
+    display: block;
+    text-align: center;
+    border-radius: 5px;
+    font-weight: bold;
+    border-style: solid;
+    
+}
+
+h2{
+    font-family: sans-serif;
+    
+}
+#a1{
+    
+    color: rgba(0, 183, 255, 0.438);
+
+}
+
+button{
+    color: white;
+    background-color: rgba(0, 102, 255, 0.777);
+    border-radius: 5px;
+    text-align: center;
+    
+   height: 50px;
+   width: 200px;
+   align-items: center;
+   
+}
+
+#id1{
+    text-align: start;
+}
+
+
+#id2{
+    text-align: right;
+}
+h4{
+    font-weight: lighter;
+}
+
+div{
+
+    height: 1400px;
+    width: 1000px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+

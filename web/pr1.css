@@ -1,0 +1,26 @@
+#p1{
+    height: 2000px;
+    background-image: url("rm1.avif");
+    background-size: cover;
+
+
+
+
+
+}
+#p2{
+   height: 200px;
+   width: 200px;
+   background-color: coral;
+   border: 2px solid black;
+   background-image: url("trees.avif");
+  text-align: center;
+  position: static;
+  right: 50%;
+   color: white;
+
+
+
+
+
+}

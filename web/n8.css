@@ -1,0 +1,69 @@
+div{
+   height: 100px;
+   width: 100px;
+   background-color: #f08804;
+   border: 2px solid black;
+   display: inline-block;
+
+
+
+
+}
+#a1{
+   position: static;
+   background-color:rgba(195, 127, 255, 0.209) ;
+}
+#a2{
+  background-color: chocolate;
+   position: relative;
+   right: 20px;
+}
+
+
+#a3{
+    top: 0px;
+    background-color: cadetblue;
+   position: absolute;
+   left: 200px;
+}
+
+#a4{
+   position: fixed;
+   background-color:lightslategrey ;
+   left: 0px;
+ 
+   top: 0px;
+}
+
+#a5{
+   top: 100px;
+   background-color: rgb(218, 112, 176);
+  position: sticky;
+  left: 20px;
+}
+
+
+
+#a7{
+   background-color: rgba(195, 127, 255, 0.209);
+   position: relative;
+   top:20px;
+   left: 20px;
+   z-index: -1;
+}
+#a8{
+   background-color: rgba(195, 127, 255, 1);
+   position: relative;
+   left: 10px;
+   z-index: 1;
+}
+
+
+#a9{
+   
+   background-color: rgba(50, 56, 90, 0.795);
+   top: 10px;
+   position: relative;
+   right: 20px;
+   z-index: 3;
+}

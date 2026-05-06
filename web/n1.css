@@ -1,0 +1,18 @@
+.he{
+    
+    background-color: pink;
+    color: black;
+   text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+    height: 50;
+    width: 50;
+}
+
+.mo{
+    color: rgba(4, 6, 290, 90);
+    background-color: white;
+    height: fit-content;
+    text-align: center;
+    
+}

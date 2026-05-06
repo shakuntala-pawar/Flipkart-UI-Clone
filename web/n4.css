@@ -1,0 +1,94 @@
+#noi{
+    color: aqua;
+    text-decoration: red underline;
+}
+
+#sia{
+    color:coral;
+}
+#g2{
+    color: yellow;
+    background-color: black;
+}
+h3{
+    color: rgb(50, gr200een, 100blue); 
+}
+#p1{
+    color: #ff0000;
+}
+#p2{
+    color: #ffff00;
+}
+
+.box{
+    
+    background-color: pink;
+    color: black;
+    height: 50%;
+    width: 50%;
+    text-decoration: dashed;
+}
+
+.m1{
+    color: brown;
+    text-align: center;
+}
+
+#g1{
+    color: blue;
+    background-color: greenyellow;
+}
+a{
+    text-decoration: none;
+}
+
+#h1{font-weight: normal;}
+#h2{font-weight: bold;}
+#h3{font-weight: bolder;}
+#h4{font-weight: lighter;}
+
+.kiu{
+    color: palevioletred;
+    background-color: black;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-transform: capitalize;
+    text-decoration: gray underline;
+    font-weight: lighter;
+   
+    
+}
+#hi{
+    text-decoration: none;
+    font-family: Arial;
+    color: slateblue;
+    text-align: center;
+    font-size: 20px;
+    list-style: none;
+    line-height: 2px;
+}
+#hi1{
+    text-decoration: none;
+    font-family: Arial;
+    color: slateblue;
+    text-align: center;
+    font-size: 20px;
+    list-style: none;
+    line-height: 20px;
+}
+
+
+
+
+
+#abc1{
+   color:purple;
+   font-size: 10px;
+}
+#abc2{
+    color:purple;
+    font-size: 20px;
+}
+#abc3{
+    color:purple;
+    font-size: 30px;
+ }

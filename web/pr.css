@@ -1,0 +1,57 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+#nav{ background-color: black;
+     color: white;
+     height: 60px;
+
+
+
+
+}
+button{
+    background-color: #f08804;
+    color:black;
+}
+
+
+a{
+    color: white;
+    margin-right: 200px;
+    text-decoration: none;
+    }
+
+#logo{
+
+    color: #f08804;
+}
+.contentbox{
+
+    height: 50px;
+    width: 50px;
+    
+    color: black;
+    display: flex;
+    border: 2px solid black;
+    margin: 25px;
+    padding:25px;
+    font-size: 10px;
+
+    
+}
+#content{
+
+    display: inline-block;
+    height: 500px;
+}
+footer{
+    background-color: black;
+    color: #f08804;
+    text-align: center;
+    font-size: 25px;
+    line-height: normal;
+}
+
+

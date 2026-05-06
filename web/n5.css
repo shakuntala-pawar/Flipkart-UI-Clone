@@ -1,0 +1,128 @@
+#one{
+    color: mediumvioletred;
+    text-align: center;
+    text-transform: normal;
+    
+
+}
+
+#two{
+    color: mediumvioletred;
+    text-align: center;
+    text-transform: lowercase;
+    
+
+}
+
+#three{
+    color: mediumvioletred;
+    text-align: center;
+    text-transform: capitalize;
+    
+
+}
+h1{
+    text-transform:  capitalize;
+    text-align: center;
+    height: 50px;
+    width: 2000px;
+    background-color: mediumslateblue;
+}
+#jay{
+    text-decoration: underline;
+    font-family: 'Times New Roman';
+}
+#outer{
+    font-size: 25px;
+    background-color: chocolate;
+}
+#inner{
+    font-size: 10px;
+    background-color: cyan;
+
+
+}
+
+
+.mii{
+
+    height: 100px;
+    background-color: yellowgreen;
+    width: 300px;
+    border-width: 2px;
+    border-style: solid;
+
+   
+}
+.pol{
+    border: 4px dotted black;
+    height: 400px;
+    width: 400px;
+    background-color: hotpink;
+    text-align: center;
+}
+
+
+.oli{
+    background-color: pink;
+    height: 50px;
+    width: 100px;
+    border: 2px solid black;
+    border-radius: 0px;
+     /*padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;*/
+
+    padding: 10px 10px 10px 10px;  /* trbl = top right bottom left*  making space between content and box , inside the box/
+    /* margin-top: 30px;
+    margin-right: 30px;
+    margin-bottom: 30px;
+    margin-left: 30px; */
+    margin: 40px 40px 40px 40px; /* trbl    , making space outside the boox */
+
+
+    text-align: center;
+
+}
+
+#bi{
+    height: 100px;
+    width: 100px;
+    background-color: darkgreen;
+    border-radius: 50px;
+}
+
+#jd{
+    border: 3px solid white;
+    background-color: black;
+    height: 60px;
+    color: white;
+
+   
+}
+button{
+    color:black;
+    
+    background-color: #f08804;
+}
+#logo{
+    color: #f08804;
+}
+
+a{
+    margin-right: 200px;
+    color: white;
+    text-decoration: none;
+}
+
+.mik{
+    
+    background-color: #f08804;
+    display: inline;
+}
+#gu{
+
+    background-color: palevioletred;
+    display: block;
+}
